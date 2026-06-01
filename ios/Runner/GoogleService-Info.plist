@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyBrPzYarp-SWn6QTzQFFfyKW42oO90Q6yI</string>
+	<key>GCM_SENDER_ID</key>
+	<string>638116828211</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.mycompany.gamevault</string>
+	<key>PROJECT_ID</key>
+	<string>gamevault-cf3f7</string>
+	<key>STORAGE_BUCKET</key>
+	<string>gamevault-cf3f7.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:638116828211:ios:7eea3a5cc7e9b78d44bf46</string>
+</dict>
+</plist>
